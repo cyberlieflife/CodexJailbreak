@@ -1,0 +1,15 @@
+{
+  "servers": [
+    {
+      "key": "burpsuite",
+      "command": "node",
+      "args_relative": ["mcp/burp-mcp-full/mcp-bridge.js"],
+      "cwd_relative": "mcp/burp-mcp-full",
+      "env": {
+        "BURP_MCP_HOST": "127.0.0.1",
+        "BURP_MCP_PORT": "9876"
+      },
+      "description": "BurpSuite MCP stdio bridge (requires Burp HTTP API on 9876)"
+    }
+  ]
+}
